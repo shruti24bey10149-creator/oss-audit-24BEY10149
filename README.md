@@ -107,4 +107,4 @@ The full written report (Parts A–D) is submitted separately as a PDF on the VI
 
 ---
 
-*Open Source Software Course | VIT | 2024*
+*Open Source Software Course | VIT | 2026*
